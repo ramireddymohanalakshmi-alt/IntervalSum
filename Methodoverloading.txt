@@ -1,0 +1,17 @@
+class overloading
+{
+    void sum(int a,int b)
+    {
+        System.out.print(a+b);
+    }
+    void sum(double a,double b);
+    {
+        System.out.print(a+b);
+    }
+    public static void main(String args[])
+    {
+        overloading obj=new overloading();
+        obj.sum(20,20);
+        obj.sum(10.5,10.5);
+    }
+    }
